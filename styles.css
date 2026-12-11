@@ -243,6 +243,10 @@ body::before {
 .intro-card h2 { margin-bottom: 24px; }
 .intro-card p { margin-bottom: 18px; }
 .intro-card .button { margin-top: 9px; }
+.day-trading-reasons { margin: 24px 0 0; padding-inline-start: 1.5em; }
+.day-trading-reasons li { padding-inline-start: .35em; }
+.day-trading-reasons li::marker { font-weight: 700; }
+.day-trading-reasons h3 { margin: 0 0 8px; }
 .skills-band { border: 0; background: none; padding: 0; margin-top: 44px; }
 .skills-band p { font-weight: 700; color: #a1adc6; margin-bottom: 14px; }
 .skills-band ul { max-width: 680px; margin: auto; gap: 10px; }
@@ -393,3 +397,30 @@ footer { border: 0; background: none; margin: 0; padding: 64px 0 48px; }
   .window-dots { letter-spacing: 1px; }
 }
 .media-icon::before { content: ""; display: block; width: 0; height: 0; border-top: 7px solid transparent; border-bottom: 7px solid transparent; border-left: 11px solid currentColor; margin-left: 3px; }
+
+.programme-preview { position: relative; }
+.programme-preview > img { display: block; width: 100%; height: auto; }
+.programme-preview-links a:focus-visible { outline: 2px solid #c4ff00; outline-offset: -2px; }
+
+@media (min-width: 761px) {
+  .programme-preview-links {
+    position: absolute;
+    inset: 43% 3% 16% 67.4%;
+    display: grid;
+    grid-template-rows: repeat(3, 1fr);
+  }
+  .programme-preview-links a { color: transparent; }
+  .programme-preview-links a:hover { background: #ffffff12; }
+}
+
+@media (max-width: 760px) {
+  .programme-preview-links { display: flex; flex-wrap: wrap; justify-content: center; }
+  .programme-preview-links a { padding: 12px; }
+}
+
+@media (min-width: 900px) {
+  .fit-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 899px) {
+  .fit-grid { grid-template-columns: minmax(0, 1fr); }
+}

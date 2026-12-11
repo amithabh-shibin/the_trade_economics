@@ -359,7 +359,7 @@ footer { border: 0; background: none; margin: 0; padding: 64px 0 48px; }
 .window-body a:hover { color: var(--blue); }
 .path-list { width: min(100%,1020px); margin: auto; display: grid; gap: 18px; }
 .path-card { padding: clamp(23px,4vw,37px); display: grid; grid-template-columns: 3fr 2fr; gap: 22px; align-items: center; }
-.path-card img { width: 100%; aspect-ratio: 16/10; object-fit: cover; border-radius: 12px; }
+.path-card img { width: 100%; height: auto; aspect-ratio: 16/10; object-fit: cover; border-radius: 12px; }
 .path-card h3 { margin: 5px 0 9px; }
 .system-compare { grid-template-columns: repeat(2,minmax(0,1fr)); }
 .system-cta { padding: clamp(24px,5vw,56px); }

@@ -170,3 +170,14 @@ html { scroll-padding-top: 122px; }
 @media(max-width:620px) {
   .hero-copy .brand-tagline { letter-spacing: .11em; margin-top: 20px; }
 }
+
+.founder-story { align-items: start; }
+.founder-story .founder-copy > p { max-width: 65ch; }
+@media (min-width: 801px) {
+  .founder-story { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
+}
+@media (max-width: 800px) {
+  .founder-story { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .founder-story .frame { width: 100%; max-width: 440px; margin-inline: auto; }
+  .founder-story .founder-copy { width: 100%; max-width: 65ch; margin-inline: auto; }
+}
